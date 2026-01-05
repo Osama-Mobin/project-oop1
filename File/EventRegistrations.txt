@@ -1,0 +1,2 @@
+22;tom;t@gmail.com;0171896788;Seminar;Regular
+01;akabr;akbar@34gmaail.com;01833;Workshop;Regular
