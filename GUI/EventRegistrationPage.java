@@ -62,11 +62,11 @@ public class EventRegistrationPage extends JFrame implements ActionListener {
         ticketCombo.setFont(font15);
         panel.add(ticketCombo);
 
-        addBtn = createButton(panel, 300, 50, 120, 30, "Add", new Color(70, 130, 180));
+        addBtn = createButton(panel, 300, 50, 120, 30, "Insert", new Color(70, 130, 180));
         updateBtn = createButton(panel, 300, 90, 120, 30, "Update", new Color(34, 139, 34));
         deleteBtn = createButton(panel, 300, 130, 120, 30, "Delete", new Color(178, 34, 34));
 
-        loadBtn = createButton(panel, 300, 170, 120, 30, "Load", new Color(72, 61, 139));
+        loadBtn = createButton(panel, 300, 170, 120, 30, "Get", new Color(72, 61, 139));
         saveBtn = createButton(panel, 300, 210, 120, 30, "Save", new Color(123, 104, 238));
         clearBtn = createButton(panel, 300, 250, 120, 30, "Clear", new Color(105, 105, 105));
 
